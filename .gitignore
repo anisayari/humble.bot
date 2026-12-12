@@ -1,3 +1,11 @@
 
 *.iml
 *.xml
+
+# Local activity logs, exports and credentials
+*.csv
+*.log
+.env
+.env.*
+__pycache__/
+*.pyc

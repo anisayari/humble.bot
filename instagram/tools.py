@@ -75,7 +75,7 @@ def init_header(file, reset=False):
     if reset:
         f = open(file, "w+")
         f.close()
-        data=['time','name','liked','followed']
+        data=['time','name','user_id','liked','followed','choice']
         save_data(data,file)
 
 def save_data(data, file):
