@@ -3,8 +3,10 @@
 *.xml
 
 # Local activity logs, exports and credentials
-*.csv
-*.log
+*.[cC][sS][vV]
+*.[lL][oO][gG]
+private/
+activity*.json
 .env
 .env.*
 __pycache__/
